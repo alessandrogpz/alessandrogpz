@@ -2,7 +2,7 @@
 
 # ALESSANDRO PEREZ
 
-### SOFTWARE & GAME ENGINEER
+### COMPUTER GRAPHICS, SIMULATIONS & QUANTUM COMPUTING
 
 <img src="https://komarev.com/ghpvc/?username=alessandrogpz&label=PROFILE+VIEWS&color=red&style=flat-square" alt="profile views" />
 
